@@ -1,7 +1,7 @@
 # Hesab Dar | حساب‌دار
 
 <p align="center">
-  <img src="assets/hesab-dar-banner.png" alt="Hesab Dar Banner" width="100%">
+  <img src="assets/hesab-dar-banner.svg" alt="Hesab Dar Banner" width="100%">
 </p>
 
 <h2 align="center">Your Money. Your Records. Your Control.</h2>

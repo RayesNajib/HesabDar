@@ -1,7 +1,7 @@
 # حساب‌دار | Hesab Dar
 
 <p align="center">
-  <img src="assets/hesab-dar-banner.png" alt="بنر حساب‌دار" width="100%">
+  <img src="assets/hesab-dar-banner.svg" alt="بنر حساب‌دار" width="100%">
 </p>
 
 <h2 align="center">پول تو، حساب تو، کنترل تو</h2>
