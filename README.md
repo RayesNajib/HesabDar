@@ -166,3 +166,8 @@ Read the full [LICENSE](LICENSE).
   <br><br>
   © 2026 Najibullah Mohammadi. All Rights Reserved.
 </p>
+
+## Privacy & Terms
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Use](TERMS.md)
