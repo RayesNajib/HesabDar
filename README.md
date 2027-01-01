@@ -116,7 +116,7 @@ It is free, works offline, and needs no sign-up.
 ## Screenshots
 
 <p align="center">
-  <i>Application screenshots will be added here.</i>
+  <img src="assets/hesab-dar-screenshots.svg" alt="Hesab Dar — home, reports and transactions" width="100%">
 </p>
 
 ## Privacy
